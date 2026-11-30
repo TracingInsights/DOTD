@@ -1,8 +1,35 @@
 {
   "year": 2026,
-  "total_races": 21,
-  "last_updated": "2026-11-23T23:04:43.008340+00:00",
+  "total_races": 22,
+  "last_updated": "2026-11-30T05:56:51.398349+00:00",
   "races": [
+    {
+      "race_name": "Qatar Grand Prix",
+      "year": 2026,
+      "winner": "Oscar Piastri",
+      "voting_results": [
+        {
+          "driver": "Oscar Piastri",
+          "percentage": 19.11
+        },
+        {
+          "driver": "Kimi Antonelli",
+          "percentage": 19.09
+        },
+        {
+          "driver": "Max Verstappen",
+          "percentage": 16.35
+        },
+        {
+          "driver": "George Russell",
+          "percentage": 11.47
+        },
+        {
+          "driver": "Lando Norris",
+          "percentage": 5.72
+        }
+      ]
+    },
     {
       "race_name": "Las Vegas Grand Prix",
       "year": 2026,

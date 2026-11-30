@@ -1,0 +1,27 @@
+{
+  "race_name": "Qatar Grand Prix",
+  "year": 2026,
+  "winner": "Oscar Piastri",
+  "voting_results": [
+    {
+      "driver": "Oscar Piastri",
+      "percentage": 19.11
+    },
+    {
+      "driver": "Kimi Antonelli",
+      "percentage": 19.09
+    },
+    {
+      "driver": "Max Verstappen",
+      "percentage": 16.35
+    },
+    {
+      "driver": "George Russell",
+      "percentage": 11.47
+    },
+    {
+      "driver": "Lando Norris",
+      "percentage": 5.72
+    }
+  ]
+}
