@@ -1,0 +1,27 @@
+{
+  "race_name": "Abu Dhabi Grand Prix",
+  "year": 2026,
+  "winner": "Max Verstappen",
+  "voting_results": [
+    {
+      "driver": "Max Verstappen",
+      "percentage": 26.6
+    },
+    {
+      "driver": "Oscar Piastri",
+      "percentage": 23.19
+    },
+    {
+      "driver": "Lando Norris",
+      "percentage": 11.88
+    },
+    {
+      "driver": "Kimi Antonelli",
+      "percentage": 8.19
+    },
+    {
+      "driver": "Lance Stroll",
+      "percentage": 5.62
+    }
+  ]
+}
